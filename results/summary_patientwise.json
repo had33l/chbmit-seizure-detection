@@ -1,0 +1,20 @@
+{
+ "evaluation": "patient-wise",
+ "n_patients": 5,
+ "seizures": 26,
+ "detected": 16,
+ "sensitivity": 0.6153846153846154,
+ "false_alarms": 1768,
+ "hours": 308.31444444444446,
+ "fa_per_hour": 5.734405350958437,
+ "median_latency_s": 20.0,
+ "window_auroc_pooled": 0.8547071203141876,
+ "window_avg_precision_pooled": 0.014991968720301976,
+ "window_auroc_median_per_case": 0.880712210927606,
+ "positive_window_share": 0.0018273972898403185,
+ "max_fa_per_hour_target": 1.0,
+ "smooth_windows": 3,
+ "neg_ratio": 10.0,
+ "random_window_split_auroc": 0.9905483533771707,
+ "random_window_split_avg_precision": 0.7790392604327875
+}

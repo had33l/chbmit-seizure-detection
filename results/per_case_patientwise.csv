@@ -1,0 +1,6 @@
+case,patient,threshold,seizures,detected,sensitivity,false_alarms,hours,fa_per_hour,median_latency_s,auroc
+chb01,chb01,0.876,7,1,0.143,5,40.423,0.124,24.0,0.516
+chb02,chb02,0.641,3,3,1.0,136,35.216,3.862,4.0,0.987
+chb03,chb03,0.784,7,3,0.429,0,37.883,0.0,24.0,0.966
+chb04,chb04,0.024,4,4,1.0,843,155.949,5.406,40.0,0.877
+chb05,chb05,0.925,5,5,1.0,784,38.843,20.184,16.0,0.881

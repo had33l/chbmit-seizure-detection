@@ -1,0 +1,27 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+venv/
+.env
+
+# EEG dataset (large files)
+data/
+*.edf
+
+# Generated features and caches
+cache/
+*.npz
+
+# Results (keep if you want to publish them separately)
+# results/
+
+# Logs
+*.log
+
+# OS / IDE
+.DS_Store
+.vscode/
+
